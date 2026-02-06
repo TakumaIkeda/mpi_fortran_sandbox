@@ -1,0 +1,3 @@
+# mpi_fortran_sandbox
+
+FortranでMPIプログラムを使うときのサンドボックス
